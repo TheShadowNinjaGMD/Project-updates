@@ -1,0 +1,10 @@
+# Project updates
+
+> Updates to my other projects e.g. releases, app icon updates. These do not affect the project's code.
+
+Project updates is a free, open-source open-source project by TheShadowNinjaGMD.
+
+## Links
+
+- [Source code](https://github.com/TheShadowNinjaGMD/Project-updates): the repository, including the README and licence
+- [More projects by TheShadowNinjaGMD](https://theshadowninjagmd.github.io/): portfolio of apps, games and tools
